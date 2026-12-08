@@ -1,0 +1,13 @@
+.top-notice-banner-block {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-bottom: 1px solid #f5c6cb;
+    padding: 15px; text-align: center;
+    font-family: sans-serif; 
+    font-weight: bold; 
+    width: 100%;
+    z-index: 99999;
+}
+.top-notice-working-hrs {
+    margin: 0; padding: 0;
+}
